@@ -28,6 +28,15 @@ Your Financial Dashboard has been comprehensively reviewed and fixed for:
 - Troubleshooting guide
 - Common commands
 
+### For Testing Locally
+**Testing Guide:** [`LOCAL_TESTING.md`](LOCAL_TESTING.md)
+- 7-phase testing approach
+- API endpoint testing examples
+- Automated test scripts (Windows & Linux)
+- Performance testing
+- Pre-production checklist
+- Common issues and fixes
+
 ### For Production Deployment
 **Deployment Guide:** [`DEPLOYMENT.md`](DEPLOYMENT.md)
 - Oracle VPS setup
@@ -156,10 +165,11 @@ Follow [`DEPLOYMENT.md`](DEPLOYMENT.md) step-by-step for:
 
 1. **First Time?** → Start with [`README.md`](README.md)
 2. **Setting Up Locally?** → Read [`DEVELOPER_SETUP.md`](DEVELOPER_SETUP.md)
-3. **Going to Production?** → Read [`DEPLOYMENT.md`](DEPLOYMENT.md)
-4. **Security Review?** → Read [`SECURITY.md`](SECURITY.md)
-5. **Quick Reference?** → Use [`QUICK_REFERENCE.md`](QUICK_REFERENCE.md)
-6. **Understanding Changes?** → Read [`REVIEW_SUMMARY.md`](REVIEW_SUMMARY.md)
+3. **Testing Locally?** → Read [`LOCAL_TESTING.md`](LOCAL_TESTING.md) ← **YOU ARE HERE**
+4. **Going to Production?** → Read [`DEPLOYMENT.md`](DEPLOYMENT.md)
+5. **Security Review?** → Read [`SECURITY.md`](SECURITY.md)
+6. **Quick Reference?** → Use [`QUICK_REFERENCE.md`](QUICK_REFERENCE.md)
+7. **Understanding Changes?** → Read [`REVIEW_SUMMARY.md`](REVIEW_SUMMARY.md)
 
 ---
 
@@ -186,6 +196,9 @@ Follow [`DEPLOYMENT.md`](DEPLOYMENT.md) step-by-step for:
 
 ### "How do I start developing locally?"
 → Read [`DEVELOPER_SETUP.md`](DEVELOPER_SETUP.md)
+
+### "How do I test this before deploying?"
+→ Read [`LOCAL_TESTING.md`](LOCAL_TESTING.md) and run `./test-local.ps1` or `./test-local.sh`
 
 ### "How do I deploy to production?"
 → Read [`DEPLOYMENT.md`](DEPLOYMENT.md)

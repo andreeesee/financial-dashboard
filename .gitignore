@@ -4,6 +4,7 @@
 .env*.local
 
 # Credentials and secrets
+.local/                    # Git-ignored directory for local credentials
 google-credentials.json
 *.pem
 *.key
