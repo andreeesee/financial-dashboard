@@ -1,0 +1,44 @@
+# Environment variables
+.env
+.env.local
+.env*.local
+
+# Credentials and secrets
+google-credentials.json
+*.pem
+*.key
+*.p12
+
+# Node dependencies
+node_modules/
+package-lock.json
+pnpm-lock.yaml
+
+# Build outputs
+dist/
+build/
+*.tsbuildinfo
+
+# Runtime artifacts
+.DS_Store
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Docker
+.dockerignore
+
+# Database
+pgdata/
+
+# Temp files
+.tmp/
+tmp/
