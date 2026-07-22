@@ -8,25 +8,12 @@ import {
   type ColumnDef,
   type SortingState,
 } from '@tanstack/react-table'
-import {
-  Table,
-  TableBody,
-  TableCell,
-  TableHead,
-  TableHeader,
-  TableRow,
-} from '../../lib/shadcn/table'
-import { Input } from '../../lib/shadcn/input'
-import { Badge } from '../../lib/shadcn/badge'
-import { Button } from '../../lib/shadcn/button'
+import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from '../../components/ui/table'
+import { Input } from '../../components/ui/input'
+import { Badge } from '../../components/ui/badge'
+import { Button } from '../../components/ui/button'
+import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '../../components/ui/select'
 import { ArrowUpDown, ArrowUp, ArrowDown, Search } from 'lucide-react'
-import {
-  Select,
-  SelectContent,
-  SelectItem,
-  SelectTrigger,
-  SelectValue,
-} from '../../lib/shadcn/select'
 import { CardNetworkIcon } from './CardAssets'
 
 export type Statement = {

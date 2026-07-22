@@ -9,12 +9,12 @@ import {
   Legend,
   ResponsiveContainer,
 } from 'recharts'
-import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '../lib/shadcn/card'
-import { Badge } from '../lib/shadcn/badge'
-import { Button } from '../lib/shadcn/button'
-import { Skeleton } from '../lib/shadcn/skeleton'
-import { Alert, AlertDescription, AlertTitle } from '../lib/shadcn/alert'
-import { Tabs, TabsContent, TabsList, TabsTrigger } from '../lib/shadcn/tabs'
+import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '../components/ui/card'
+import { Badge } from '../components/ui/badge'
+import { Button } from '../components/ui/button'
+import { Skeleton } from '../components/ui/skeleton'
+import { Alert, AlertDescription, AlertTitle } from '../components/ui/alert'
+import { Tabs, TabsContent, TabsList, TabsTrigger } from '../components/ui/tabs'
 import {
   CreditCard,
   RefreshCw,
