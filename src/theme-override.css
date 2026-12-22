@@ -1,0 +1,39 @@
+:root {
+  --primary: 238 76% 60%;
+  --primary-foreground: 0 0% 100%;
+  --ring: 238 76% 60%;
+
+  --background: 220 20% 97%;
+  --card: 0 0% 100%;
+  --muted: 220 14% 94%;
+  --muted-foreground: 220 9% 44%;
+  --accent: 220 14% 94%;
+
+  --chart-1: 238 76% 60%;
+  --chart-2: 173 58% 44%;
+  --chart-3: 44 93% 52%;
+  --chart-4: 349 80% 60%;
+  --chart-5: 264 52% 58%;
+
+  --border: 220 13% 88%;
+}
+
+.dark {
+  --primary: 238 76% 66%;
+  --primary-foreground: 0 0% 100%;
+  --ring: 238 76% 66%;
+
+  --background: 222 18% 10%;
+  --card: 222 16% 14%;
+  --muted: 222 14% 18%;
+  --muted-foreground: 220 9% 58%;
+  --accent: 222 14% 18%;
+
+  --chart-1: 238 76% 66%;
+  --chart-2: 173 58% 50%;
+  --chart-3: 44 93% 58%;
+  --chart-4: 349 80% 66%;
+  --chart-5: 264 52% 64%;
+
+  --border: 222 12% 24%;
+}
